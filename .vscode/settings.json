@@ -1,0 +1,12 @@
+{
+  "deno.enable": true,
+  "jsts-chat-features.skills.enabled": false,
+  // "editor.semanticHighlighting.enabled": false,
+
+  "[javascript]": {
+    "editor.defaultFormatter": "denoland.vscode-deno"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "denoland.vscode-deno"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "imports": {
+    "@std/assert": "jsr:@std/assert"
+  },
+  "lint": {
+    "rules": {
+      "exclude": ["no-case-declarations"]
+    }
+  }
+}
